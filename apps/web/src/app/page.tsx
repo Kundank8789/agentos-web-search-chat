@@ -332,7 +332,7 @@ export default function DashboardPage() {
             </div>
 
             <h1 className="text-3xl font-semibold tracking-tight md:text-4xl">
-              AI Operations Dashboard
+              agentos-web-search-chat
             </h1>
 
             <p className="mt-2 max-w-2xl text-sm text-zinc-500 md:text-base">
