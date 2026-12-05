@@ -297,7 +297,7 @@ See [`design.md`](./design.md) for the design decisions, architecture, implement
 
 ## Author
 
-**Kundan kumar**
+**Kundan rajput**
 
 GitHub: https://github.com/Kundank8789
 
